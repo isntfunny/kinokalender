@@ -72,20 +72,6 @@ UID:tt36555259-2027-02-04@imdb-de-calendar
 URL:https://www.imdb.com/title/tt36555259/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt36415529\nPoster: https://m.media-amazon.com/images/M/MV5BMDMzOGVkMDktZDg3Zi00MDk2LWJjN2QtZjdmMTg3NDE0YjdlXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Behemoth!
-UID:tt36415529-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt36415529/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt38350704\nPoster: https://m.media-amazon.com/images/M/MV5BYjVmNzhlYzgtZjU4OS00YWRiLTg0MmYtZmEwYWRjZTU1YmE3XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Papaya
-UID:tt38350704-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt38350704/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270304
 DESCRIPTION:IMDB: tt33295857\nPoster: https://m.media-amazon.com/images/M/MV5BYWVhZGZlYjgtNWQ4Ny00NjdlLTk3MDItZGI0Mjc5NzRlNmYzXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Karoshi
@@ -98,13 +84,6 @@ DESCRIPTION:IMDB: tt35606013\nPoster: https://m.media-amazon.com/images/M/MV5BN2
 SUMMARY:🍿 The Rescue
 UID:tt35606013-2027-02-18@imdb-de-calendar
 URL:https://www.imdb.com/title/tt35606013/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261210
-DESCRIPTION:IMDB: tt39215184\nPoster: https://m.media-amazon.com/images/M/MV5BZmE1NzEyNjctMWQ5NS00ZTgzLTkyMDctNGYzYmJiZTk5ZThjXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Two Mountains Weighing Down My Chest
-UID:tt39215184-2026-12-10@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39215184/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270415
@@ -185,7 +164,7 @@ URL:https://www.imdb.com/title/tt43507449/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
-DESCRIPTION:IMDB: tt34512981\nPoster: https://m.media-amazon.com/images/M/MV5BMWUyNWFhZDctMTlmNy00ZDFhLWE4NDEtMWQzZGQxM2ZmM2NiXkEyXkFqcGc@._V1_.jpg
+DESCRIPTION:IMDB: tt34512981\nPoster: https://m.media-amazon.com/images/M/MV5BYzhiYmE0NmItZTIyOC00YWMwLWE0ODItYTBlZGM2Nzc5ZjQ1XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Ice Age: Boiling Point
 UID:tt34512981-2027-01-28@imdb-de-calendar
 URL:https://www.imdb.com/title/tt34512981/
@@ -233,13 +212,6 @@ UID:tt39119853-2026-12-24@imdb-de-calendar
 URL:https://www.imdb.com/title/tt39119853/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt32432428\nPoster: https://m.media-amazon.com/images/M/MV5BNWY3ZmRhOTQtZDE4ZS00NmNlLWIwNjgtZTdkY2I4NjRmMjY5XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Violent Night 2
-UID:tt32432428-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt32432428/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261210
 DESCRIPTION:IMDB: tt2321555\nPoster: https://m.media-amazon.com/images/M/MV5BZmJhNzk4OGMtOTlmNC00ODAxLWFkYjYtY2RhYWVmNDg5YmViXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 The Cat in the Hat
@@ -266,13 +238,6 @@ DESCRIPTION:IMDB: tt43677673
 SUMMARY:🍿 Boys for Life
 UID:tt43677673-2027-04-15@imdb-de-calendar
 URL:https://www.imdb.com/title/tt43677673/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-DESCRIPTION:IMDB: tt39089756\nPoster: https://m.media-amazon.com/images/M/MV5BNDMwNzE3MmUtNmVlMS00OWFkLWJjMGItNTIxMTQxNjI1OGVlXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Un bon patron
-UID:tt39089756-2027-02-25@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39089756/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270225
@@ -331,11 +296,11 @@ UID:tt33484317-2026-12-10@imdb-de-calendar
 URL:https://www.imdb.com/title/tt33484317/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271021
-DESCRIPTION:IMDB: tt39104938
-SUMMARY:🍿 Paranormal Activity 8
-UID:tt39104938-2027-10-21@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39104938/
+DTSTART;VALUE=DATE:20270415
+DESCRIPTION:IMDB: tt39089756\nPoster: https://m.media-amazon.com/images/M/MV5BNDMwNzE3MmUtNmVlMS00OWFkLWJjMGItNTIxMTQxNjI1OGVlXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Un bon patron
+UID:tt39089756-2027-04-15@imdb-de-calendar
+URL:https://www.imdb.com/title/tt39089756/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270415
@@ -352,6 +317,20 @@ UID:tt26735127-2026-12-23@imdb-de-calendar
 URL:https://www.imdb.com/title/tt26735127/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271021
+DESCRIPTION:IMDB: tt39104938
+SUMMARY:🍿 Paranormal Activity 8
+UID:tt39104938-2027-10-21@imdb-de-calendar
+URL:https://www.imdb.com/title/tt39104938/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270222
+DESCRIPTION:IMDB: tt42051155
+SUMMARY:🍿 The Ogglies 2
+UID:tt42051155-2027-02-22@imdb-de-calendar
+URL:https://www.imdb.com/title/tt42051155/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261224
 DESCRIPTION:IMDB: tt13848364\nPoster: https://m.media-amazon.com/images/M/MV5BMDM0YmQxYTYtYTc2Ni00ZDUzLTg3NjUtZWIwNDMzNGYyNzYwXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 We Are All Strangers
@@ -366,15 +345,8 @@ UID:tt43548237-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt43548237/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt33400312\nPoster: https://m.media-amazon.com/images/M/MV5BMjE0NTk1YWEtOTZlNC00NWYzLWFmZGMtM2IyYmRlNTJjYjcyXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Bearcave
-UID:tt33400312-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt33400312/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270218
-DESCRIPTION:IMDB: tt32359344
+DESCRIPTION:IMDB: tt32359344\nPoster: https://m.media-amazon.com/images/M/MV5BYmE2NjYxMTQtYTIyYy00NmM1LTlhYmItYTBmZjc0OGFhYTVjXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Wife & Dog
 UID:tt32359344-2027-02-18@imdb-de-calendar
 URL:https://www.imdb.com/title/tt32359344/
@@ -394,18 +366,18 @@ UID:tt37458298-2027-01-28@imdb-de-calendar
 URL:https://www.imdb.com/title/tt37458298/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
-DESCRIPTION:IMDB: tt37537634\nPoster: https://m.media-amazon.com/images/M/MV5BNGFkODAwNWYtNWJjOS00ZDRjLTg1ZmMtMjUyYWZiNzhkOGEyXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Follies
-UID:tt37537634-2026-12-24@imdb-de-calendar
-URL:https://www.imdb.com/title/tt37537634/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
 DESCRIPTION:IMDB: tt13975248\nPoster: https://m.media-amazon.com/images/M/MV5BZmJmNGJlYTYtMDAwOS00YWNlLThjNmUtM2EyNjAzYTk5ODBmXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Árru
 UID:tt13975248-2027-01-28@imdb-de-calendar
 URL:https://www.imdb.com/title/tt13975248/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261224
+DESCRIPTION:IMDB: tt37537634\nPoster: https://m.media-amazon.com/images/M/MV5BNGFkODAwNWYtNWJjOS00ZDRjLTg1ZmMtMjUyYWZiNzhkOGEyXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Follies
+UID:tt37537634-2026-12-24@imdb-de-calendar
+URL:https://www.imdb.com/title/tt37537634/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270126
@@ -464,25 +436,11 @@ UID:tt44567004-2027-01-28@imdb-de-calendar
 URL:https://www.imdb.com/title/tt44567004/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270121
-DESCRIPTION:IMDB: tt16911616\nPoster: https://m.media-amazon.com/images/M/MV5BMjQ4NjkxZDUtN2EyMC00ODAyLWFiY2MtYmU1YTI2Yzg4ZGFmXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Animal Friends
-UID:tt16911616-2027-01-21@imdb-de-calendar
-URL:https://www.imdb.com/title/tt16911616/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
 DESCRIPTION:IMDB: tt28601337\nPoster: https://m.media-amazon.com/images/M/MV5BNmFlYTQ2NjgtNGE3MC00ODk4LWFjMWQtOTlkMjRjZjAwNTczXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 The Quiet Son
 UID:tt28601337-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt28601337/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270318
-DESCRIPTION:IMDB: tt42719199\nPoster: https://m.media-amazon.com/images/M/MV5BOTU5ZjVjNTAtMDRkMi00MTljLWI0OTctYWYyNWVkYWExNjI3XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Memories of a Forest
-UID:tt42719199-2027-03-18@imdb-de-calendar
-URL:https://www.imdb.com/title/tt42719199/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
@@ -511,6 +469,13 @@ DESCRIPTION:IMDB: tt34718200\nPoster: https://m.media-amazon.com/images/M/MV5BND
 SUMMARY:🍿 The Debut
 UID:tt34718200-2027-01-21@imdb-de-calendar
 URL:https://www.imdb.com/title/tt34718200/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270930
+DESCRIPTION:IMDB: tt40380750
+SUMMARY:🍿 Mama\, bitte lern Deutsch
+UID:tt40380750-2027-09-30@imdb-de-calendar
+URL:https://www.imdb.com/title/tt40380750/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270128
@@ -555,6 +520,13 @@ UID:tt26443610-2027-03-04@imdb-de-calendar
 URL:https://www.imdb.com/title/tt26443610/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:IMDB: tt39215184\nPoster: https://m.media-amazon.com/images/M/MV5BZmE1NzEyNjctMWQ5NS00ZTgzLTkyMDctNGYzYmJiZTk5ZThjXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Two Mountains Weighing Down My Chest
+UID:tt39215184-2027-03-04@imdb-de-calendar
+URL:https://www.imdb.com/title/tt39215184/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270610
 DESCRIPTION:IMDB: tt36963968\nPoster: https://m.media-amazon.com/images/M/MV5BOTJhMDkzY2YtMTU0NC00NWFlLTllMDAtNThjYjNmNjQ3YzExXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 John Rambo
@@ -570,8 +542,8 @@ URL:https://www.imdb.com/title/tt37541372/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270311
-DESCRIPTION:IMDB: tt42833482\nPoster: https://m.media-amazon.com/images/M/MV5BNTc3MWYzNmItZTFmZC00MTMyLTlkMmEtMDRkZThkYWNlZGZlXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 The Chosen: The Crucifixion
+DESCRIPTION:IMDB: tt42833482\nPoster: https://m.media-amazon.com/images/M/MV5BYjA0MmVlM2ItOWE5NS00MzM0LWIxMWYtMjVkYzI0MDRkMGI1XkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 The Chosen: Crucifixion
 UID:tt42833482-2027-03-11@imdb-de-calendar
 URL:https://www.imdb.com/title/tt42833482/
 END:VEVENT
@@ -646,6 +618,13 @@ UID:tt37660889-2026-12-17@imdb-de-calendar
 URL:https://www.imdb.com/title/tt37660889/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+DESCRIPTION:IMDB: tt38551604\nPoster: https://m.media-amazon.com/images/M/MV5BY2QyNDdkMDYtZWI2Ny00M2Y2LThkNDctNmMxZDBmNmNiZmNkXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Sacred Heart: His Reign Has No End
+UID:tt38551604-2027-02-18@imdb-de-calendar
+URL:https://www.imdb.com/title/tt38551604/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:IMDB: tt41593500\nPoster: https://m.media-amazon.com/images/M/MV5BOTMzYTY4MjgtNDlhYy00MzliLWE1ZTgtMmFmYTFlMGFmYzI5XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Rehearsals for a Revolution
@@ -688,18 +667,11 @@ UID:tt32593356-2027-08-12@imdb-de-calendar
 URL:https://www.imdb.com/title/tt32593356/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt43350807\nPoster: https://m.media-amazon.com/images/M/MV5BMWIxMGNmNDMtZjkyMC00MTAyLWE4ZWUtNjM3ZDU2YTU0Nzg2XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 2 Aile Arasinda
-UID:tt43350807-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt43350807/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270114
-DESCRIPTION:IMDB: tt43228299
-SUMMARY:🍿 Sterben für Anfänger
-UID:tt43228299-2027-01-14@imdb-de-calendar
-URL:https://www.imdb.com/title/tt43228299/
+DTSTART;VALUE=DATE:20271028
+DESCRIPTION:IMDB: tt42204717
+SUMMARY:🍿 Hui Buh und der Fluch der Dschinn
+UID:tt42204717-2027-10-28@imdb-de-calendar
+URL:https://www.imdb.com/title/tt42204717/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270204
@@ -730,25 +702,11 @@ UID:tt45368687-2026-12-10@imdb-de-calendar
 URL:https://www.imdb.com/title/tt45368687/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20271028
-DESCRIPTION:IMDB: tt42204717
-SUMMARY:🍿 Hui Buh und der Fluch der Dschinn
-UID:tt42204717-2027-10-28@imdb-de-calendar
-URL:https://www.imdb.com/title/tt42204717/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270527
 DESCRIPTION:IMDB: tt23143606\nPoster: https://m.media-amazon.com/images/M/MV5BMTI3OGM0OTctMmM3OC00OGMzLWExODctN2I0YmFmNzQ3YTEzXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 I'll Be Gone in June
 UID:tt23143606-2027-05-27@imdb-de-calendar
 URL:https://www.imdb.com/title/tt23143606/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt32243339\nPoster: https://m.media-amazon.com/images/M/MV5BMjYwOTI2ZDItOTNkYy00MDNlLTg5NWMtMjMwODFiYzlkNzA3XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Asterix: The Kingdom of Nubia
-UID:tt32243339-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt32243339/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270211
@@ -786,13 +744,6 @@ UID:tt38120758-2027-05-06@imdb-de-calendar
 URL:https://www.imdb.com/title/tt38120758/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt37660587\nPoster: https://m.media-amazon.com/images/M/MV5BMjdmNTUzNDUtMGQzMi00OTA4LWJmM2UtYTkwYTg3M2YwOWVkXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 At Work
-UID:tt37660587-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt37660587/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271028
 DESCRIPTION:IMDB: tt44688459
 SUMMARY:🍿 Frankie
@@ -809,7 +760,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270304
 DESCRIPTION:IMDB: tt35856133\nPoster: https://m.media-amazon.com/images/M/MV5BY2NhODRhMWUtNTZlZi00YjJiLTk3ZTAtNWYyNjE4YjgyZTUyXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 De Gaulle: Liberté
+SUMMARY:🍿 De Gaulle - Part II: Liberty
 UID:tt35856133-2027-03-04@imdb-de-calendar
 URL:https://www.imdb.com/title/tt35856133/
 END:VEVENT
@@ -821,39 +772,32 @@ UID:tt27797382-2027-02-02@imdb-de-calendar
 URL:https://www.imdb.com/title/tt27797382/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270408
-DESCRIPTION:IMDB: tt34900169
-SUMMARY:🍿 Panic Carefully
-UID:tt34900169-2027-04-08@imdb-de-calendar
-URL:https://www.imdb.com/title/tt34900169/
+DTSTART;VALUE=DATE:20270101
+DESCRIPTION:IMDB: tt21151342\nPoster: https://m.media-amazon.com/images/M/MV5BOGQ2ZWU4ZjYtNTE5My00YzE0LWEzOTctZGU3MDNiMWJiNDgyXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Tears of Neon
+UID:tt21151342-2027-01-01@imdb-de-calendar
+URL:https://www.imdb.com/title/tt21151342/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261224
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:IMDB: tt34888026\nPoster: https://m.media-amazon.com/images/M/MV5BMjg2YTM3MGQtYWQ2NS00ODYwLWJiNTEtYzhmMmRiYzM0NmMwXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Woman Unknown
+UID:tt34888026-2027-03-04@imdb-de-calendar
+URL:https://www.imdb.com/title/tt34888026/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270114
 DESCRIPTION:IMDB: tt48118405\nPoster: https://m.media-amazon.com/images/M/MV5BZWE0OWY4N2ItNDViNS00MDRkLWI2NmMtYTIzZmY4MTFmZmU2XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Autokraten
-UID:tt48118405-2026-12-24@imdb-de-calendar
+UID:tt48118405-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt48118405/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt39567879\nPoster: https://m.media-amazon.com/images/M/MV5BZTg4YTI4NTAtNGEyYS00NTg2LThmYjEtNWQ5OTEyNDUyM2Y3XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Holy Wood Dust
-UID:tt39567879-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39567879/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270513
-DESCRIPTION:IMDB: tt43609247\nPoster: https://m.media-amazon.com/images/M/MV5BMmI1YTBhNjgtMmQxZC00YzE1LTkwODgtYWVmOTA2YTk1ZmFmXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Not Alone
-UID:tt43609247-2027-05-13@imdb-de-calendar
-URL:https://www.imdb.com/title/tt43609247/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt39368109\nPoster: https://m.media-amazon.com/images/M/MV5BMDEyNTllNzYtODI4Ny00OGI3LWE5MWUtZjhmZjViZDM0ZjI5XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Around Paradise
-UID:tt39368109-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39368109/
+DTSTART;VALUE=DATE:20270408
+DESCRIPTION:IMDB: tt34900169\nPoster: https://m.media-amazon.com/images/M/MV5BYTMzNmZiYmMtZTY4Zi00NjFiLWJkYzEtODZjY2Q2NGVlZTkxXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Panic Carefully
+UID:tt34900169-2027-04-08@imdb-de-calendar
+URL:https://www.imdb.com/title/tt34900169/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270225
@@ -954,6 +898,13 @@ UID:tt9077514-2027-02-11@imdb-de-calendar
 URL:https://www.imdb.com/title/tt9077514/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270218
+DESCRIPTION:IMDB: tt43645881\nPoster: https://m.media-amazon.com/images/M/MV5BOTA5MzhiNzktYjdjMS00Y2E0LWEyMGYtNmI0YjNhNmM4NzBlXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Koschka
+UID:tt43645881-2027-02-18@imdb-de-calendar
+URL:https://www.imdb.com/title/tt43645881/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270318
 DESCRIPTION:IMDB: tt31339071\nPoster: https://m.media-amazon.com/images/M/MV5BNDRmMjViYzktZjg5Ny00YmY2LWIzYzctNWI4NWY0NDJmOWVlXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 CoComelon: The Movie
@@ -968,25 +919,18 @@ UID:tt49657624-2027-09-30@imdb-de-calendar
 URL:https://www.imdb.com/title/tt49657624/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt29634374\nPoster: https://m.media-amazon.com/images/M/MV5BMTY2YmRjMTUtZjczYS00MTNlLWIzYjEtNDljMjUzNjhiOTFiXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Above the Below
-UID:tt29634374-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt29634374/
+DTSTART;VALUE=DATE:20271104
+DESCRIPTION:IMDB: tt11998406\nPoster: https://m.media-amazon.com/images/M/MV5BYTIxMGU0ODktYmMxZi00NjNkLWI5ZDEtOTU2ZTIwMjI3M2E4XkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Charlie vs the Chocolate Factory
+UID:tt11998406-2027-11-04@imdb-de-calendar
+URL:https://www.imdb.com/title/tt11998406/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt39386269\nPoster: https://m.media-amazon.com/images/M/MV5BYTcwZWIyYTUtMDIwYy00MmFmLWI1YzktNGQ0MDI2MzE3OWI5XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Unholy Night
-UID:tt39386269-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt39386269/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270506
-DESCRIPTION:IMDB: tt32241533
-SUMMARY:🍿 Brave Heart Yakari
-UID:tt32241533-2027-05-06@imdb-de-calendar
-URL:https://www.imdb.com/title/tt32241533/
+DTSTART;VALUE=DATE:20270304
+DESCRIPTION:IMDB: tt37363222\nPoster: https://m.media-amazon.com/images/M/MV5BNDczMTRhNTItOTlmOC00MmE2LWEzODMtNGViMDE3NWE1NDY0XkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Elsinore
+UID:tt37363222-2027-03-04@imdb-de-calendar
+URL:https://www.imdb.com/title/tt37363222/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
@@ -996,25 +940,11 @@ UID:tt35935357-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt35935357/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt38593970\nPoster: https://m.media-amazon.com/images/M/MV5BYWM5ODQzZjAtOWRhNS00OWMyLWE3MWEtMTRjMmY5NzgwNTkzXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Zusammen ist man weniger getrennt.
-UID:tt38593970-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt38593970/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270805
 DESCRIPTION:IMDB: tt29626822
 SUMMARY:🍿 The Otter Club
 UID:tt29626822-2027-08-05@imdb-de-calendar
 URL:https://www.imdb.com/title/tt29626822/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt30135006\nPoster: https://m.media-amazon.com/images/M/MV5BNDdlZjVhNmYtOTNiMC00ZDVmLTg3NmMtNDZmZDI2NDg3MDkxXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 2m²
-UID:tt30135006-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt30135006/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271111
@@ -1066,6 +996,13 @@ UID:tt37539458-2026-12-24@imdb-de-calendar
 URL:https://www.imdb.com/title/tt37539458/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270617
+DESCRIPTION:IMDB: tt43258259\nPoster: https://m.media-amazon.com/images/M/MV5BYWU5YTg5ZjAtMjZjZS00YmUxLTg5YzEtNzNlY2Q1MjEzODlkXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 The Miserable Mother
+UID:tt43258259-2027-06-17@imdb-de-calendar
+URL:https://www.imdb.com/title/tt43258259/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270101
 DESCRIPTION:IMDB: tt33837526\nPoster: https://m.media-amazon.com/images/M/MV5BOTMzYzRmMDYtNDY2OC00Yjk4LTk1YjQtMDdlMDY4MTI1MDA2XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 The Fence
@@ -1073,11 +1010,11 @@ UID:tt33837526-2027-01-01@imdb-de-calendar
 URL:https://www.imdb.com/title/tt33837526/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt18270542\nPoster: https://m.media-amazon.com/images/M/MV5BZTE5OTkyYzYtOWVmZS00Y2E2LTk2NmMtZmE4Y2NkYTI2M2ZmXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Ray Gunn
-UID:tt18270542-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt18270542/
+DTSTART;VALUE=DATE:20271204
+DESCRIPTION:IMDB: tt8201848\nPoster: https://m.media-amazon.com/images/M/MV5BYzU1Nzc4ZjgtMTczNC00ZThkLWE5ZWMtZWEyOTQ5MTQxZTVjXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 The Spice Girls
+UID:tt8201848-2027-12-04@imdb-de-calendar
+URL:https://www.imdb.com/title/tt8201848/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270114
@@ -1122,13 +1059,6 @@ UID:tt8992304-2027-02-25@imdb-de-calendar
 URL:https://www.imdb.com/title/tt8992304/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt43695441\nPoster: https://m.media-amazon.com/images/M/MV5BOGFhNzBiZGItYjM0Yy00NTcyLTg4OTQtMTdlMDkxN2U2ZjllXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Nur für Verrückte
-UID:tt43695441-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt43695441/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270715
 DESCRIPTION:IMDB: tt33378087
 SUMMARY:🍿 Crawl 2
@@ -1157,11 +1087,11 @@ UID:tt30093348-2027-02-11@imdb-de-calendar
 URL:https://www.imdb.com/title/tt30093348/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt27110882\nPoster: https://m.media-amazon.com/images/M/MV5BNGVhODc5YWUtOWVhNi00MTcwLTk5MWYtODJlYjlkMjgyMjllXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 El bus de la vida
-UID:tt27110882-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt27110882/
+DTSTART;VALUE=DATE:20271202
+DESCRIPTION:IMDB: tt30343245
+SUMMARY:🍿 Naughty
+UID:tt30343245-2027-12-02@imdb-de-calendar
+URL:https://www.imdb.com/title/tt30343245/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
@@ -1214,7 +1144,7 @@ URL:https://www.imdb.com/title/tt42206170/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270617
-DESCRIPTION:IMDB: tt16360004\nPoster: https://m.media-amazon.com/images/M/MV5BYjkwOWViYzYtMDQzNi00N2U0LWIxYTktNWE2ZDYyM2FhN2M5XkEyXkFqcGc@._V1_.jpg
+DESCRIPTION:IMDB: tt16360004\nPoster: https://m.media-amazon.com/images/M/MV5BNjY5MDc3MTMtYmIxMy00YjY2LWE2MTEtZDNkYjU2MzE1MDk2XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Spider-Man: Beyond the Spider-Verse
 UID:tt16360004-2027-06-17@imdb-de-calendar
 URL:https://www.imdb.com/title/tt16360004/
@@ -1276,6 +1206,13 @@ UID:tt5782552-2027-10-07@imdb-de-calendar
 URL:https://www.imdb.com/title/tt5782552/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270415
+DESCRIPTION:IMDB: tt43609247\nPoster: https://m.media-amazon.com/images/M/MV5BMmI1YTBhNjgtMmQxZC00YzE1LTkwODgtYWVmOTA2YTk1ZmFmXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Not Alone
+UID:tt43609247-2027-04-15@imdb-de-calendar
+URL:https://www.imdb.com/title/tt43609247/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261212
 DESCRIPTION:IMDB: tt30648377\nPoster: https://m.media-amazon.com/images/M/MV5BMTlmYmQxZTktYTk3OC00MmViLWIzOTktOTk3OTAxYzYyNzQzXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Uma Musume: Pretty Derby - Beginning of a New Era
@@ -1332,6 +1269,20 @@ UID:tt14014196-2027-11-11@imdb-de-calendar
 URL:https://www.imdb.com/title/tt14014196/
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270415
+DESCRIPTION:IMDB: tt13660896\nPoster: https://m.media-amazon.com/images/M/MV5BMjM1ZmU2YzktOWVkOC00MDBiLWIwOWEtYzcwNTU1YTk4ZmRjXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Anna
+UID:tt13660896-2027-04-15@imdb-de-calendar
+URL:https://www.imdb.com/title/tt13660896/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270325
+DESCRIPTION:IMDB: tt35669487\nPoster: https://m.media-amazon.com/images/M/MV5BZWE2NTU4ZTYtMWQxMy00MGQ1LWI5MjMtMTEzNzZmN2YwMDA3XkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 No Rest for the Wicked
+UID:tt35669487-2027-03-25@imdb-de-calendar
+URL:https://www.imdb.com/title/tt35669487/
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270325
 DESCRIPTION:IMDB: tt33303400\nPoster: https://m.media-amazon.com/images/M/MV5BMzUxMmM4OGQtNTdkNS00YzgzLWJiNzAtZmFjYTIzZjc2NmM5XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Death Has No Master
@@ -1367,13 +1318,6 @@ UID:tt39314834-2027-04-01@imdb-de-calendar
 URL:https://www.imdb.com/title/tt39314834/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270225
-DESCRIPTION:IMDB: tt37363222\nPoster: https://m.media-amazon.com/images/M/MV5BNDczMTRhNTItOTlmOC00MmE2LWEzODMtNGViMDE3NWE1NDY0XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Elsinore
-UID:tt37363222-2027-02-25@imdb-de-calendar
-URL:https://www.imdb.com/title/tt37363222/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270121
 DESCRIPTION:IMDB: tt43716390\nPoster: https://m.media-amazon.com/images/M/MV5BNTVlMWQyMGMtMmY3Ni00MjBiLWEwNWQtZjgxZTI5MjI5ZTU1XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Komplizinnen
@@ -1395,13 +1339,6 @@ UID:tt38886307-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt38886307/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270422
-DESCRIPTION:IMDB: tt40727463
-SUMMARY:🍿 Sammy und Frida - Chaos mit Sense!
-UID:tt40727463-2027-04-22@imdb-de-calendar
-URL:https://www.imdb.com/title/tt40727463/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270225
 DESCRIPTION:IMDB: tt35494574\nPoster: https://m.media-amazon.com/images/M/MV5BMGU5Y2VjNTgtZDM0YS00Y2NkLTg5Y2YtNzg4ZTc0NDc2Nzg1XkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 Women on Trial
@@ -1409,11 +1346,11 @@ UID:tt35494574-2027-02-25@imdb-de-calendar
 URL:https://www.imdb.com/title/tt35494574/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261204
-DESCRIPTION:IMDB: tt38840418\nPoster: https://m.media-amazon.com/images/M/MV5BMDM0ZTgxYjMtMDI3MC00OGUxLTk4N2EtN2U3N2NlY2JhN2MxXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Eetha
-UID:tt38840418-2026-12-04@imdb-de-calendar
-URL:https://www.imdb.com/title/tt38840418/
+DTSTART;VALUE=DATE:20270520
+DESCRIPTION:IMDB: tt32102935
+SUMMARY:🍿 The Catch
+UID:tt32102935-2027-05-20@imdb-de-calendar
+URL:https://www.imdb.com/title/tt32102935/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261210
@@ -1430,25 +1367,11 @@ UID:tt23745668-2027-01-14@imdb-de-calendar
 URL:https://www.imdb.com/title/tt23745668/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20270520
-DESCRIPTION:IMDB: tt32102935
-SUMMARY:🍿 The Catch
-UID:tt32102935-2027-05-20@imdb-de-calendar
-URL:https://www.imdb.com/title/tt32102935/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270610
 DESCRIPTION:IMDB: tt36416299\nPoster: https://m.media-amazon.com/images/M/MV5BOGQ2OTQ0YjItZjFhNS00NWM1LTk0ZGYtZmQzN2NjODczMGYyXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 How to Train Your Dragon 2
 UID:tt36416299-2027-06-10@imdb-de-calendar
 URL:https://www.imdb.com/title/tt36416299/
-END:VEVENT
-BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261203
-DESCRIPTION:IMDB: tt45368240\nPoster: https://m.media-amazon.com/images/M/MV5BMDkwNGRiNjYtZTQ4MC00MWFhLWI3MjYtNzk1MDY2ZTNiY2Q4XkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 You Can See Everything
-UID:tt45368240-2026-12-03@imdb-de-calendar
-URL:https://www.imdb.com/title/tt45368240/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270204
@@ -1458,18 +1381,18 @@ UID:tt35621542-2027-02-04@imdb-de-calendar
 URL:https://www.imdb.com/title/tt35621542/
 END:VEVENT
 BEGIN:VEVENT
-DTSTART;VALUE=DATE:20261216
-DESCRIPTION:IMDB: tt21357150\nPoster: https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg
-SUMMARY:🍿 Avengers: Doomsday
-UID:tt21357150-2026-12-16@imdb-de-calendar
-URL:https://www.imdb.com/title/tt21357150/
-END:VEVENT
-BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261217
 DESCRIPTION:IMDB: tt39183481\nPoster: https://m.media-amazon.com/images/M/MV5BMDNmZmRmOWUtYWM1Zi00MGQ3LWE3ZjMtOGNkMDk3YmY4ZTZjXkEyXkFqcGc@._V1_.jpg
 SUMMARY:🍿 We are the Orchestra
 UID:tt39183481-2026-12-17@imdb-de-calendar
 URL:https://www.imdb.com/title/tt39183481/
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20261216
+DESCRIPTION:IMDB: tt21357150\nPoster: https://m.media-amazon.com/images/M/MV5BZmE1ODE1ZTUtNzc4OS00NmFhLTlkMTYtOGE5OThhNTczOGIyXkEyXkFqcGc@._V1_.jpg
+SUMMARY:🍿 Avengers: Doomsday
+UID:tt21357150-2026-12-16@imdb-de-calendar
+URL:https://www.imdb.com/title/tt21357150/
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270422
